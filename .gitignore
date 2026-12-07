@@ -1,0 +1,8 @@
+# Credenciales de la app web (nunca subir)
+.env
+config.php
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
